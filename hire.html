@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hire Me | Yousef Elsedy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+}
+
+.card{
+    width:100%;
+    max-width:1000px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.left h1{
+    font-size:70px;
+    font-family:'Cormorant Garamond',serif;
+    margin-bottom:20px;
+}
+
+.left h1 span{
+    color:#d6a96c;
+}
+
+.left p{
+    color:#bdbdbd;
+    line-height:2;
+}
+
+.right{
+    background:#181818;
+    padding:30px;
+    border-radius:20px;
+    border:1px solid #333;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    background:#111;
+    color:white;
+}
+
+textarea{
+    height:150px;
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#d6a96c;
+    color:#111;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+@media(max-width:768px){
+
+.card{
+    grid-template-columns:1fr;
+}
+
+.left h1{
+    font-size:50px;
+}
+
+}
+.logo{
+    font-size:38px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+
+</style>
+</head>
+<body>
+    <div class="logo">
+<a href="index.html"><span>J🪐 elseady</span></a>
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<div class="left">
+
+<h1>Hire <span>Me</span></h1>
+
+<p>
+Looking for a custom portrait, charcoal drawing,
+pencil artwork or a unique artistic piece?
+Send your request directly through WhatsApp.
+</p>
+
+</div>
+
+<div class="right">
+
+<form id="hireForm">
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Your Email"
+required>
+
+<input
+type="text"
+id="artwork"
+placeholder="Artwork Type"
+required>
+
+<textarea
+id="details"
+placeholder="Describe your request..."
+required></textarea>
+
+<button type="submit">
+Send Request via WhatsApp
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("hireForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+const name =
+document.getElementById("name").value;
+
+const email =
+document.getElementById("email").value;
+
+const artwork =
+document.getElementById("artwork").value;
+
+const details =
+document.getElementById("details").value;
+
+const message =
+"🎨 NEW ARTWORK REQUEST\n\n" +
+"👤 Name: " + name + "\n\n" +
+"📧 Email: " + email + "\n\n" +
+"🖼️ Artwork Type: " + artwork + "\n\n" +
+"📝 Details:\n" + details + "\n\n" +
+"Sent From Yousef Elsedy Portfolio";
+
+const url =
+"https://wa.me/201023151728?text=" +
+encodeURIComponent(message);
+
+window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
